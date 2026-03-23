@@ -1,0 +1,13 @@
+{
+  "name": "tp222-cleeroute",
+  "version": "1.0.0",
+  "description": "Ce projet est une API REST simple construite avec **Node.js** et **Express** pour la gestion d'articles de blog.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
